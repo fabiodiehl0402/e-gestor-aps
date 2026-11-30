@@ -155,6 +155,7 @@ maismedicos/202607.csv.gz
 maismedicos/202608.csv.gz
 maismedicos/202609.csv.gz
 maismedicos/202610.csv.gz
+maismedicos/202611.csv.gz
 qualidade_componente/2025Q1.csv.gz
 qualidade_componente/2025Q2.csv.gz
 qualidade_componente/2025Q3.csv.gz
