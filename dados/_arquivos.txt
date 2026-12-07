@@ -28,6 +28,7 @@ cobertura_acs/202605.csv.gz
 cobertura_acs/202606.csv.gz
 cobertura_acs/202607.csv.gz
 cobertura_acs/202608.csv.gz
+cobertura_acs/202609.csv.gz
 cobertura_aps/202401.csv.gz
 cobertura_aps/202402.csv.gz
 cobertura_aps/202403.csv.gz
@@ -58,6 +59,7 @@ cobertura_aps/202605.csv.gz
 cobertura_aps/202606.csv.gz
 cobertura_aps/202607.csv.gz
 cobertura_aps/202608.csv.gz
+cobertura_aps/202609.csv.gz
 financiamento/202405.csv.gz
 financiamento/202406.csv.gz
 financiamento/202407.csv.gz
@@ -88,6 +90,7 @@ financiamento/202607.csv.gz
 financiamento/202608.csv.gz
 financiamento/202609.csv.gz
 financiamento/202610.csv.gz
+financiamento/202611.csv.gz
 financiamento_resumo_uf/202405.csv.gz
 financiamento_resumo_uf/202406.csv.gz
 financiamento_resumo_uf/202407.csv.gz
@@ -118,8 +121,11 @@ financiamento_resumo_uf/202607.csv.gz
 financiamento_resumo_uf/202608.csv.gz
 financiamento_resumo_uf/202609.csv.gz
 financiamento_resumo_uf/202610.csv.gz
+financiamento_resumo_uf/202611.csv.gz
 homologacao_equipes/202611.csv.gz
+homologacao_equipes/202612.csv.gz
 homologacao_estabelecimentos/202611.csv.gz
+homologacao_estabelecimentos/202612.csv.gz
 ibge_municipios.csv.gz
 maismedicos/202401.csv.gz
 maismedicos/202402.csv.gz
