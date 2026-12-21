@@ -1,5 +1,5 @@
 {
- "executado_em": "2026-12-07T23:06:11+00:00",
+ "executado_em": "2026-12-21T19:16:57+00:00",
  "erros": [
   "maismedicos: falhou após 5 tentativas: https://sisaps.saude.gov.br/pagamentomaismedicos/relatorio/consultarTodasCompetenciasPublico (<urlopen error [Errno 111] Connection refused>)"
  ]
